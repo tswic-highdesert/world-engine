@@ -2,7 +2,7 @@ const captures = [
   ['highlands', 'Rift highlands', 'planet-mountains', 'A river winds between steep, snow-lined cliffs'],
   ['desert', 'Glass Dune Sea', 'planet-desert', 'The dry continent seen from above'],
   ['coast', 'Coastal breakers', 'ocean-coast-surf', 'Breaking waves roll over a rocky shore beneath an overcast sky'],
-  ['runner', 'Cliff Runner', 'planet-runner-dunes', 'The Cliff Runner glides just above a dune crest'],
+  ['runner', 'Cliff Runner prototype', 'planet-runner-dunes', 'The earlier Cliff Runner sculpt glides just above a dune crest'],
   ['monsoon', 'Monsoon lowlands', 'planet-jungle', 'Wetlands and winding channels beneath the clouds'],
   ['orbit', 'Orbit', 'planet', 'The cloud-covered planet against the stars']
 ]

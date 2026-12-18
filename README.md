@@ -13,9 +13,9 @@ Fly down from orbit, follow a river through the mountains, then cut through its 
 
 [![The monsoon lowlands and the twin openings of Tide Gate](docs/images/monsoon.jpg)](docs/images/monsoon.jpg)
 
-| [![Breaking surf](docs/images/coast.jpg)](docs/images/coast.jpg) | [![Cliff Runner above the dunes](docs/images/runner.jpg)](docs/images/runner.jpg) |
+| [![Breaking surf](docs/images/coast.jpg)](docs/images/coast.jpg) | [![Early Cliff Runner sculpt above the dunes](docs/images/runner.jpg)](docs/images/runner.jpg) |
 | --- | --- |
-| Coastal breakers · `ocean-coast-surf` | Cliff Runner · `planet-runner-dunes` |
+| Coastal breakers · `ocean-coast-surf` | Cliff Runner prototype · `planet-runner-dunes` |
 
 All screenshots on this page came from the public build. Open any frame at full size or use its camera name with `./world --shot`.
 
@@ -68,13 +68,24 @@ Try flying the same route on a different planet or open a specific camera.
 
 ## How big is the world?
 
-The default planet has a **600 km radius** and a **3,770 km equator**. The public files take about **264 MB unpacked**, before Git metadata, build files and shader caches. The development checkout used for the video project has about **3.92 GB** of tracked files, including authoring material. Neither number is a finished game's install size.
+The default planet has a **600 km radius** and a **3,770 km equator**. These sizes were measured on the first public release and rounded to decimal units.
+
+| What you get | Size |
+| --- | ---: |
+| Shallow clone transfer | 214 MB |
+| Files after checkout, excluding Git metadata | 264 MB |
+| Full checkout including Git metadata | 478 MB |
+| Development files including authoring material, outside this release | 3.92 GB |
+
+Leave additional space for build products and shader caches. These numbers describe the engine project. A finished game would have its own install size.
 
 The renderer builds terrain tiles on your GPU as you move. No map server, paid service, API key or Git LFS download is required. A 5½-hour day moves the sunlight across the planet. The flight simulation ticks 120 times a second, independent of the display rate.
 
 ### What changed from the video?
 
-The public build uses the original Cliff Runner sculpt, procedural vegetation, licensed scans, a synthesized wind loop and ten CC0 sound effects. Tripo was used for some models in the development build. Those model packs and optional generated sounds are excluded. Some scenes have fewer props and animals, and the viewer may print messages about missing optional packages. Character and vehicle demos that require those packages are outside this release.
+**The public Cliff Runner uses an earlier sculpt.** It has been fitted to the current wing rig. The newer version in development has a leaf-shaped tail and groomed fur. Its Tripo model and texture maps are excluded from this release.
+
+The public build includes procedural vegetation, licensed scans, a synthesized wind loop and ten CC0 sound effects. Other Tripo model packs and optional generated sounds are excluded. Some scenes have fewer props and animals, and the viewer may print messages about missing optional packages. Character and vehicle demos that require those packages are outside this release.
 
 You can import your own assets with Blender on your PATH.
 

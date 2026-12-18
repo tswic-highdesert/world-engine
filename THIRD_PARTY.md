@@ -14,4 +14,4 @@ The [project license](LICENSE) covers the original engine, shaders, tools, tests
 | Animation | [Universal Animation Library](third_party/quaternius_ual/README.md) by Quaternius, converted by J-Ponzo, CC0. Includes actions retargeted to the sample mannequin. |
 | Sound | [Kenney and rubberduck](assets/audio/LICENSES.md), CC0 |
 
-The Cliff Runner uses the original shelter sculpt and procedural wings. Tripo exports, optional generated sound effects, third-party motion capture packs and the studio's reference library are excluded. The asset cooker accepts your own files. You are responsible for the rights to any files you import.
+The Cliff Runner uses the earlier shelter sculpt fitted to the current rig and procedural wings. Tripo exports, optional generated sound effects, third-party motion capture packs and the studio's reference library are excluded. The asset cooker accepts your own files. You are responsible for the rights to any files you import.

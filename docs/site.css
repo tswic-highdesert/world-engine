@@ -40,10 +40,11 @@ button{background:transparent;color:inherit;border:1px solid #505962;cursor:poin
 .control{gap:18px}
 .control button{width:48px;height:48px;border-radius:50%;font-size:24px}
 .control button:hover,#copy:hover{border-color:var(--mint)}
-.split{border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1.08fr;align-items:center;gap:7%}
+.split{border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1.25fr;align-items:center;gap:6%}
 .split h2{margin-bottom:24px}
 .terminal{min-width:0;background:#10161c;padding:clamp(20px,2vw,34px);border-radius:10px;border:1px solid var(--line)}
 #copy{font:600 14px Space,sans-serif;padding:6px 13px;border-radius:5px}
+pre code{font-size:clamp(12px,1vw,14px)}
 pre{white-space:pre-wrap;margin:24px 0;line-height:1.65}
 .terminal p{font-size:15px;border-top:1px solid var(--line);padding-top:22px}
 kbd{font:14px var(--mono);color:white}
