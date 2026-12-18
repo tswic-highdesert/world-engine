@@ -1,0 +1,54 @@
+{
+  "willow": {
+    "asset": "bark_willow_02",
+    "author": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "source": "https://polyhaven.com/a/bark_willow_02",
+    "tile_metres": 2.15,
+    "size": 4096,
+    "maps": {
+      "albedo": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/bark_willow_02/bark_willow_02_diff_4k.jpg",
+        "md5": "25fdc0c1adf58f13a1c29db6996d54ae"
+      },
+      "normal": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/bark_willow_02/bark_willow_02_nor_gl_4k.png",
+        "md5": "3032f8baf065d300f7204ee0c2b7f200"
+      },
+      "roughness": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/bark_willow_02/bark_willow_02_rough_4k.png",
+        "md5": "322228830ab7c014cce5aba81d4dd675"
+      },
+      "height": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/bark_willow_02/bark_willow_02_disp_4k.png",
+        "md5": "7cee5671e5299e6a6bafee541b433423"
+      }
+    }
+  },
+  "wood": {
+    "asset": "rough_wood",
+    "author": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "source": "https://polyhaven.com/a/rough_wood",
+    "tile_metres": 0.5,
+    "size": 2048,
+    "maps": {
+      "albedo": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_wood/rough_wood_diff_2k.jpg",
+        "md5": "f5f9c55696f047ceaa49dc97c5aa5526"
+      },
+      "normal": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/rough_wood/rough_wood_nor_gl_2k.png",
+        "md5": "198eec08d20acddfd651956fba2fc538"
+      },
+      "roughness": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/rough_wood/rough_wood_rough_2k.png",
+        "md5": "40e8cca6a79e9ab88fc1d8b9fed6a580"
+      },
+      "height": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/rough_wood/rough_wood_disp_2k.png",
+        "md5": "b4587bb26240fa66c26ee52572f05149"
+      }
+    }
+  }
+}

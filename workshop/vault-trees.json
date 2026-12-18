@@ -1,0 +1,5 @@
+{
+  "materials": {"bark":"willow.ktx", "wood":"wood.ktx", "moss":"moss.png", "moss_normal":"moss_normal.png"},
+  "seeds": [2107, 4519, 8873],
+  "triangle_limits": [95000, 40000, 19000]
+}

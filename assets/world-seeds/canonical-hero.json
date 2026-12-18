@@ -1,0 +1,27 @@
+{
+  "schemaVersion":1,
+  "seedId":"canonical",
+  "masterSeed":"0",
+  "tectonicSeed":"0",
+  "surfaceGravity":9.81,
+  "rotationPeriodSec":19800,
+  "planetRadius":6e+05,
+  "axialTiltDeg":23.5,
+  "atmosphereDensity":1,
+  "atmosphereScaleHeight":6800,
+  "mieHaze":1,
+  "seaLevelOffset":0,
+  "climateTempBiasC":0,
+  "climateMoistureScale":1,
+  "moonTideScale":1,
+  "windScale":1,
+  "islandArcStrength":0,
+  "rayleighTint":[
+    1,
+    1,
+    1
+  ],
+  "moonSystem":"twin",
+  "locked":true,
+  "contentHash":"72ad6efd8e47ccb5a0497539e66dadf8508c98f7d727531de38c72f561c0d4db"
+}

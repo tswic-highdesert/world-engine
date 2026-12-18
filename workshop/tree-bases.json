@@ -1,0 +1,11 @@
+{
+  "materials": {"bark": "willow.ktx", "wood": "wood.ktx", "moss": "moss.png", "moss_normal": "moss_normal.png"},
+  "triangle_limits": [57000, 11000, 2200],
+  "resident_bytes_per_site": 1782579,
+  "sites": [
+    {"name": "creek-buttress", "host": -1, "sector": 1, "form": "buttress"},
+    {"name": "bridge-fork", "host": 0, "sector": 0, "form": "flood-fork"},
+    {"name": "upper-buttress", "host": 1, "sector": 1, "form": "buttress"},
+    {"name": "opposite-fork", "host": 6, "sector": 21, "form": "flood-fork"}
+  ]
+}

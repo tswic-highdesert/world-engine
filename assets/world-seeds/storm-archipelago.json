@@ -1,0 +1,28 @@
+{
+  "schemaVersion":1,
+  "seedId":"storm-archipelago",
+  "masterSeed":"22274",
+  "tectonicSeed":"17267",
+  "surfaceGravity":10.6,
+  "rotationPeriodSec":16400,
+  "planetRadius":560000,
+  "axialTiltDeg":26,
+  "atmosphereDensity":1.32,
+  "atmosphereScaleHeight":6200,
+  "mieHaze":1.75,
+  "seaLevelOffset":380,
+  "climateTempBiasC":1.5,
+  "climateMoistureScale":1.55,
+  "moonTideScale":2,
+  "windScale":2.35,
+  "islandArcStrength":1,
+  "stormIntensity":2.15,
+  "rayleighTint":[
+    0.54,
+    0.72,
+    1.32
+  ],
+  "moonSystem":"twin",
+  "locked":true,
+  "contentHash":"3030f050ae4bfbe098c2682c7637dac77c3abd0914d64cc2c650ad851c8e9e8b"
+}

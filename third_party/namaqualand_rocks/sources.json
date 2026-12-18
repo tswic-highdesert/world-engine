@@ -1,0 +1,103 @@
+{
+  "namaqualand_boulder_03": {
+    "authors": {
+      "Jenelle van Heerden": "modeling",
+      "Dario Barresi": "Photography"
+    },
+    "source": "https://polyhaven.com/a/namaqualand_boulder_03",
+    "files": {
+      "namaqualand_boulder_03/textures/namaqualand_boulder_03_arm_2k.jpg": {
+        "size": 2441884,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/namaqualand_boulder_03/namaqualand_boulder_03_arm_2k.jpg",
+        "md5": "3c5421ec927e1f25d62c75ae69474402"
+      },
+      "namaqualand_boulder_03/namaqualand_boulder_03.bin": {
+        "size": 1450268,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/namaqualand_boulder_03/namaqualand_boulder_03.bin",
+        "md5": "ded61ea310a66144546eac2a891b6dba"
+      },
+      "namaqualand_boulder_03/textures/namaqualand_boulder_03_nor_gl_2k.jpg": {
+        "size": 2919390,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/namaqualand_boulder_03/namaqualand_boulder_03_nor_gl_2k.jpg",
+        "md5": "28de2b985022f5329bc5ff47b8648e20"
+      },
+      "namaqualand_boulder_03/textures/namaqualand_boulder_03_diff_2k.jpg": {
+        "size": 3341422,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/namaqualand_boulder_03/namaqualand_boulder_03_diff_2k.jpg",
+        "md5": "15932af831e44b675c18c3ef54398dc8"
+      },
+      "namaqualand_boulder_03/namaqualand_boulder_03.gltf": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/namaqualand_boulder_03/namaqualand_boulder_03_2k.gltf",
+        "size": 2823,
+        "md5": "51e9fe01b1b5420b955488ba907497c8"
+      }
+    }
+  },
+  "namaqualand_boulder_04": {
+    "authors": {
+      "Jenelle van Heerden": "All"
+    },
+    "source": "https://polyhaven.com/a/namaqualand_boulder_04",
+    "files": {
+      "namaqualand_boulder_04/textures/namaqualand_boulder_04_nor_gl_2k.jpg": {
+        "size": 3152936,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/namaqualand_boulder_04/namaqualand_boulder_04_nor_gl_2k.jpg",
+        "md5": "889dbf0a767d24e54ac47b98a6beab73"
+      },
+      "namaqualand_boulder_04/textures/namaqualand_boulder_04_arm_2k.jpg": {
+        "size": 2312195,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/namaqualand_boulder_04/namaqualand_boulder_04_arm_2k.jpg",
+        "md5": "96359f20e2193209100c7ae3a8e41720"
+      },
+      "namaqualand_boulder_04/textures/namaqualand_boulder_04_diff_2k.jpg": {
+        "size": 3338065,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/namaqualand_boulder_04/namaqualand_boulder_04_diff_2k.jpg",
+        "md5": "9de0d9fe68a7567c23a40600cd0c1d04"
+      },
+      "namaqualand_boulder_04/namaqualand_boulder_04.bin": {
+        "size": 1319676,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/namaqualand_boulder_04/namaqualand_boulder_04.bin",
+        "md5": "bd83376dfe39432568dc13a8fb738953"
+      },
+      "namaqualand_boulder_04/namaqualand_boulder_04.gltf": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/namaqualand_boulder_04/namaqualand_boulder_04_2k.gltf",
+        "size": 2818,
+        "md5": "ea9a944e115a14b01a56d010d0b25e62"
+      }
+    }
+  },
+  "namaqualand_stones_01": {
+    "authors": {
+      "Greg Zaal": "Photography",
+      "Jenelle van Heerden": "modeling"
+    },
+    "source": "https://polyhaven.com/a/namaqualand_stones_01",
+    "files": {
+      "namaqualand_stones_01/textures/namaqualand_stones_01_nor_gl_2k.jpg": {
+        "size": 3967288,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/namaqualand_stones_01/namaqualand_stones_01_nor_gl_2k.jpg",
+        "md5": "298d94717b3a79324b04189746522c93"
+      },
+      "namaqualand_stones_01/textures/namaqualand_stones_01_arm_2k.jpg": {
+        "size": 2462431,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/namaqualand_stones_01/namaqualand_stones_01_arm_2k.jpg",
+        "md5": "d58f3cdf76abfe3f753282e566f66c1e"
+      },
+      "namaqualand_stones_01/textures/namaqualand_stones_01_diff_2k.jpg": {
+        "size": 2667129,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/namaqualand_stones_01/namaqualand_stones_01_diff_2k.jpg",
+        "md5": "4181823b709edec717ca04f2d4cf8aa4"
+      },
+      "namaqualand_stones_01/namaqualand_stones_01.bin": {
+        "size": 1599304,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/namaqualand_stones_01/namaqualand_stones_01.bin",
+        "md5": "65f3ea82d94ebf1113eae180aa85d68a"
+      },
+      "namaqualand_stones_01/namaqualand_stones_01.gltf": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/namaqualand_stones_01/namaqualand_stones_01_2k.gltf",
+        "size": 8681,
+        "md5": "e2d986fe8c51a68e2823915249ac5bc8"
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion":1,
+  "seedId":"misty-jungle-moon",
+  "masterSeed":"29015",
+  "tectonicSeed":"9503",
+  "surfaceGravity":3.8,
+  "rotationPeriodSec":28800,
+  "planetRadius":270000,
+  "axialTiltDeg":10,
+  "atmosphereDensity":1.28,
+  "atmosphereScaleHeight":8800,
+  "mieHaze":1.45,
+  "seaLevelOffset":-40,
+  "climateTempBiasC":6,
+  "climateMoistureScale":1.75,
+  "moonTideScale":0.65,
+  "windScale":0.85,
+  "islandArcStrength":0.15,
+  "stormIntensity":1.05,
+  "rayleighTint":[
+    0.4,
+    1.62,
+    1.2
+  ],
+  "moonSystem":"tyrant",
+  "locked":true,
+  "contentHash":"0dccb51044dafc9d6ef346e3444955865e68e84a36377e80893ab2ff72a722ad"
+}

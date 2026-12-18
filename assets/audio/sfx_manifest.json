@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "model_id": "eleven_text_to_sound_v2",
+  "normalization": {
+    "integrated_lufs": -14,
+    "true_peak_dbtp": -1
+  },
+  "sources": {
+    "kenney-impact": {
+      "author": "Kenney",
+      "title": "Impact Sounds 1.0",
+      "url": "https://kenney.nl/assets/impact-sounds",
+      "license": "CC0-1.0",
+      "archive_sha256": "029d734af1582474edf3a694d1b0cebc97c1c152f2f39fa34d4c2bafc5de77f8",
+      "license_member": "License.txt",
+      "members": {
+        "bark": {
+          "member": "Audio/impactPlank_medium_001.ogg",
+          "sha256": "d7c304319f8beac616231b62041fa8da74045b62d7155965516efb9b19303df4"
+        },
+        "snow": {
+          "member": "Audio/footstep_snow_002.ogg",
+          "sha256": "db52bafdc66304f3b999f2c29227826c65993916e630ac2ffbca17d07b263178"
+        },
+        "metal": {
+          "member": "Audio/impactMetal_light_003.ogg",
+          "sha256": "92d5db6bfc672d9dc1b4f390b2900504f013187fa36335472554fafefa9050b1"
+        },
+        "fracture": {
+          "member": "Audio/impactMining_002.ogg",
+          "sha256": "059558ec751115ca6b1441e00f0adc837c1a3eeb0a066b109e0fd879fc5d0b0c"
+        }
+      }
+    },
+    "kenney-sci-fi": {
+      "author": "Kenney",
+      "title": "Sci-Fi Sounds 1.0",
+      "url": "https://kenney.nl/assets/sci-fi-sounds",
+      "license": "CC0-1.0",
+      "archive_sha256": "119340f351a5098ad814f78719438c0da355a9ce8a4c8a3af6a8d48aa3d49e04",
+      "license_member": "License.txt",
+      "members": {
+        "beam": {
+          "member": "Audio/thrusterFire_002.ogg",
+          "sha256": "5f7731c30196d73777d62eec7cb36a28bf63852e70244057b7625b888e71a3a8"
+        },
+        "rumble": {
+          "member": "Audio/lowFrequency_explosion_000.ogg",
+          "sha256": "3cb48d86dab63140cfb9aaeea4d4a6846abaca5831d157d8adbec0490da26343"
+        }
+      }
+    },
+    "rubberduck-water": {
+      "author": "rubberduck",
+      "title": "40 CC0 water splash slime SFX",
+      "url": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx",
+      "download_url": "https://opengameart.org/sites/default/files/water-splash-slime-sfx.zip",
+      "license": "CC0-1.0",
+      "archive_sha256": "7cd39abb49d4362a37ba18dc0e454c7dc1d08029d4e5b683149046bc237b2eba",
+      "members": {
+        "mud": {
+          "member": "slime_05.ogg",
+          "sha256": "6127939fac0319d821e13c54c14b6ccb16544f5ac1c5e4057ea6e75fc308f70f"
+        },
+        "splash": {
+          "member": "splash_03.ogg",
+          "sha256": "ae2cff9a47934ece590dda45ff18acf89c5c98cb5497ce71c50b3a315b225a94"
+        },
+        "rain": {
+          "member": "loop_rain.ogg",
+          "sha256": "4e836ff06b7d88b97c17ec08f43c3678201bee1ec414bcb456252f784a7be4a4"
+        },
+        "bubbles": {
+          "member": "loop_bubbles_02.ogg",
+          "sha256": "e1b572a7a0ed264313b1ed3e66c3ee9839bcc04fd0bea913ff68158208623166"
+        }
+      }
+    }
+  },
+  "cues": [
+    {
+      "id": "bark",
+      "group": "contacts",
+      "prompt": "One bare claw planting on a hollow fallen trunk. A close dry wooden knock followed by a small flake of bark breaking. Fast onset, quiet tail, isolated on silence.",
+      "duration_seconds": 0.65,
+      "prompt_influence": 0.85,
+      "loop": false,
+      "crossfade_seconds": 0
+    },
+    {
+      "id": "mud",
+      "group": "contacts",
+      "prompt": "A single heavy paw pressing into wet leaf humus and pulling free. Soft low thud, then sticky suction and damp fibers tearing. Close, dry microphone; no walking sequence.",
+      "duration_seconds": 0.8,
+      "prompt_influence": 0.85,
+      "loop": false,
+      "crossfade_seconds": 0
+    },
+    {
+      "id": "scree",
+      "group": "contacts",
+      "prompt": "One weight-bearing step on loose angular scree. A short stone knock followed by tiny gravel pieces skittering downhill and settling. Isolated, no room reflections.",
+      "duration_seconds": 0.85,
+      "prompt_influence": 0.85,
+      "loop": false,
+      "crossfade_seconds": 0
+    },
+    {
+      "id": "splash",
+      "group": "contacts",
+      "prompt": "One foot entering ankle-deep creek water. Slap first, a small fan of distinct droplets falling back, quick decay. No ongoing stream or second step.",
+      "duration_seconds": 0.9,
+      "prompt_influence": 0.8,
+      "loop": false,
+      "crossfade_seconds": 0
+    },
+    {
+      "id": "snow",
+      "group": "contacts",
+      "prompt": "One compact boot print in fresh cold snow. Tight squeak of ice crystals under weight, soft granular crunch on release. No wind or other steps.",
+      "duration_seconds": 0.7,
+      "prompt_influence": 0.88,
+      "loop": false,
+      "crossfade_seconds": 0
+    },
+    {
+      "id": "metal",
+      "group": "contacts",
+      "prompt": "Single heel contact on a steel maintenance deck. Short blunt attack and a small metallic ring damped by the frame. No large clang, no footsteps after it.",
+      "duration_seconds": 0.65,
+      "prompt_influence": 0.83,
+      "loop": false,
+      "crossfade_seconds": 0
+    },
+    {
+      "id": "basalt",
+      "group": "contacts",
+      "prompt": "One hard footfall on a solid slab of volcanic basalt. Dense low knock with a papery scrape of sole across stone. Close perspective, isolated on silence.",
+      "duration_seconds": 0.65,
+      "prompt_influence": 0.82,
+      "loop": false,
+      "crossfade_seconds": 0
+    },
+    {
+      "id": "wingbeat",
+      "group": "flight",
+      "prompt": "A single powerful downstroke of a large leathery wing. Hear the membrane tighten, displace air, then flutter briefly. Close overhead perspective, no voice, no repeated flapping.",
+      "duration_seconds": 0.9,
+      "prompt_influence": 0.72,
+      "loop": false,
+      "crossfade_seconds": 0
+    },
+    {
+      "id": "swoosh",
+      "group": "flight",
+      "prompt": "One fast gliding animal passing a stationary microphone. Filtered air swells, sweeps past, then recedes. Broad soft air noise with a hint of feather edges, no engine or calls.",
+      "duration_seconds": 1.2,
+      "prompt_influence": 0.72,
+      "loop": false,
+      "crossfade_seconds": 0
+    },
+    {
+      "id": "strider",
+      "group": "wildlife",
+      "prompt": "A grazing sedge-strider gives one short nasal warning snort. Two breathy resonances in a low throat, trailing into a dry exhale. One animal, no background.",
+      "duration_seconds": 1.2,
+      "prompt_influence": 0.7,
+      "loop": false,
+      "crossfade_seconds": 0
+    },
+    {
+      "id": "hound",
+      "group": "wildlife",
+      "prompt": "Single alarm bark from a thorn-hound. A sharp, raspy onset drops into a chesty descending growl and stops. Record the creature alone outdoors, no echo.",
+      "duration_seconds": 1,
+      "prompt_influence": 0.72,
+      "loop": false,
+      "crossfade_seconds": 0
+    },
+    {
+      "id": "chitin",
+      "group": "wildlife",
+      "prompt": "Two irregular clicks from the jaws of a large chitinous arachnid. Brittle shell on shell, tiny scraping aftersound, clean silence behind it.",
+      "duration_seconds": 0.7,
+      "prompt_influence": 0.8,
+      "loop": false,
+      "crossfade_seconds": 0
+    },
+    {
+      "id": "raptor",
+      "group": "wildlife",
+      "prompt": "One storm-raptor contact call. A piercing upward whistle breaks into a coarse descending note; an airy breath closes it. Isolated bird, quiet sky.",
+      "duration_seconds": 1.5,
+      "prompt_influence": 0.7,
+      "loop": false,
+      "crossfade_seconds": 0
+    },
+    {
+      "id": "leviathan",
+      "group": "wildlife",
+      "prompt": "One submerged pelagic leviathan answering from deep water. Low groan with two beating overtones and a slow downward pitch bend. Hydrophone perspective, no bubbles, no music.",
+      "duration_seconds": 3,
+      "prompt_influence": 0.68,
+      "loop": false,
+      "crossfade_seconds": 0
+    },
+    {
+      "id": "chorus",
+      "group": "wildlife",
+      "prompt": "A small pocket of dusk wildlife: two isolated insect trills answered by one hollow amphibian croak, then a gap. One short exchange, no continuous noise floor.",
+      "duration_seconds": 2.5,
+      "prompt_influence": 0.68,
+      "loop": false,
+      "crossfade_seconds": 0
+    },
+    {
+      "id": "jungle",
+      "group": "habitats",
+      "prompt": "Steady equatorial forest understory from a fixed microphone. Overlapping quiet insect bands drift in and out at different rates, with occasional distant leaf friction. No prominent solo calls or rain. Continuous through both ends.",
+      "duration_seconds": 18,
+      "prompt_influence": 0.7,
+      "loop": true,
+      "crossfade_seconds": 0.8
+    },
+    {
+      "id": "rain",
+      "group": "habitats",
+      "prompt": "Continuous moderate rain on a broadleaf canopy. Near scattered fat leaf taps over a soft diffuse shower further up. Stable intensity across both ends, without thunder or a fade.",
+      "duration_seconds": 16,
+      "prompt_influence": 0.78,
+      "loop": true,
+      "crossfade_seconds": 0.65
+    },
+    {
+      "id": "surf",
+      "group": "habitats",
+      "prompt": "Rocky coast heard from just above the tide line. Irregular overlapping sheets of surf fold onto stone, hiss and drain between pebbles. Consistent sea state, no gulls, voices or wind buffeting.",
+      "duration_seconds": 20,
+      "prompt_influence": 0.74,
+      "loop": true,
+      "crossfade_seconds": 1.1
+    },
+    {
+      "id": "kelp",
+      "group": "habitats",
+      "prompt": "Underwater hydrophone in a twilight kelp canyon. Soft low water movement, slow frond creaks and fine suspended grit, continuously present. No diver breathing, mammals, surface surf or music.",
+      "duration_seconds": 18,
+      "prompt_influence": 0.68,
+      "loop": true,
+      "crossfade_seconds": 1
+    },
+    {
+      "id": "bubbles",
+      "group": "habitats",
+      "prompt": "Small gas bubbles seeping from an underwater fissure, recorded by hydrophone. Random little strings of soft liquid ticks separated by gaps; steady seep across both ends, no diver breaths.",
+      "duration_seconds": 10,
+      "prompt_influence": 0.76,
+      "loop": true,
+      "crossfade_seconds": 0.45
+    },
+    {
+      "id": "vent",
+      "group": "habitats",
+      "prompt": "Deep hydrothermal vent heard through water. Continuous low turbulent rumble, fine mineral hiss and uneven surges. Dark and close, no sharp eruptions or distinct pitched drone.",
+      "duration_seconds": 18,
+      "prompt_influence": 0.7,
+      "loop": true,
+      "crossfade_seconds": 1
+    },
+    {
+      "id": "ridge",
+      "group": "habitats",
+      "prompt": "High alpine ridge wind curling around exposed basalt. Several overlapping airy whistles drift above lower buffeting, long uneven gusts, steady underlying wind at both ends. No birds or trees.",
+      "duration_seconds": 20,
+      "prompt_influence": 0.72,
+      "loop": true,
+      "crossfade_seconds": 1.2
+    },
+    {
+      "id": "charge",
+      "group": "orbital_mining",
+      "prompt": "Mining laser capacitors charging once. A low electrical hum narrows into a rising harmonic whine with a crisp relay latch at readiness. End cleanly before the beam fires.",
+      "duration_seconds": 1.0,
+      "prompt_influence": 0.8,
+      "loop": false,
+      "crossfade_seconds": 0
+    },
+    {
+      "id": "beam",
+      "group": "orbital_mining",
+      "prompt": "Already-active industrial mining laser boring into bedrock. Sustained bright electric rasp over a dense low jet roar, fine uneven fluctuations. Continuous centered beam without startup, impacts or shutdown.",
+      "duration_seconds": 5,
+      "prompt_influence": 0.78,
+      "loop": true,
+      "crossfade_seconds": 0.22
+    },
+    {
+      "id": "fracture",
+      "group": "orbital_mining",
+      "prompt": "One brittle fracture of massive rock stressed by heating. Sharp close crack, two smaller secondary splits and a brief fall of debris. No blast, weapon or music.",
+      "duration_seconds": 1.4,
+      "prompt_influence": 0.84,
+      "loop": false,
+      "crossfade_seconds": 0
+    },
+    {
+      "id": "rumble",
+      "group": "orbital_mining",
+      "prompt": "A newly cut crater wall settling once. Low rocky shudder, rolling material and fading distant granular impacts; the last pebbles come to rest. No fire or machinery.",
+      "duration_seconds": 3,
+      "prompt_influence": 0.75,
+      "loop": false,
+      "crossfade_seconds": 0
+    }
+  ]
+}

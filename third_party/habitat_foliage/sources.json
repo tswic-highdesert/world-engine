@@ -1,0 +1,60 @@
+{
+  "grass_medium_02": {
+    "Diffuse": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/grass_medium_02/grass_medium_02_diff_4k.jpg",
+      "md5": "8aa6513fe1445291fe5a629028319605"
+    },
+    "nor_gl": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/grass_medium_02/grass_medium_02_nor_gl_4k.jpg",
+      "md5": "ba185c444eb8b556d30046e0581e5037"
+    },
+    "Rough": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/grass_medium_02/grass_medium_02_rough_4k.jpg",
+      "md5": "a3f9ea2f307fccfb0df39056015ece24"
+    },
+    "Alpha": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/grass_medium_02/grass_medium_02_alpha_4k.jpg",
+      "md5": "d5c77597f0d1dd046822abff0665779b"
+    }
+  },
+  "fern_02": {
+    "Diffuse": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/fern_02/fern_02_diff_4k.jpg",
+      "md5": "07642c942fe65ae5b03b212398ba7004"
+    },
+    "nor_gl": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/fern_02/fern_02_nor_gl_4k.jpg",
+      "md5": "1a35f2135cd71a64a255406b11f988a2"
+    },
+    "Rough": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/fern_02/fern_02_rough_4k.jpg",
+      "md5": "a2ea8358113d2bc7f78a0a5772a0972d"
+    },
+    "Alpha": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/fern_02/fern_02_alpha_4k.jpg",
+      "md5": "44f66e4dea932e84f5a7c358f420e9f6"
+    }
+  },
+  "periwinkle_plant": {
+    "Diffuse": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/periwinkle_plant/periwinkle_plant_diff_4k.jpg",
+      "md5": "7e7c39c1ff2c1b04119be2394e4ce082"
+    },
+    "nor_gl": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/periwinkle_plant/periwinkle_plant_nor_gl_4k.jpg",
+      "md5": "0e9b5c914b34b4102927f042c246b0f7"
+    },
+    "Rough": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/periwinkle_plant/periwinkle_plant_rough_4k.jpg",
+      "md5": "894e9e52ab4a65e5be65a66cf5633d49"
+    },
+    "opacity": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/periwinkle_plant/periwinkle_plant_opacity_4k.jpg",
+      "md5": "1394163e68e654ded7cfc124f222e62b"
+    },
+    "translucency": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/periwinkle_plant/periwinkle_plant_translucency_4k.jpg",
+      "md5": "094b0ba8d09c780ff4254f8c6e0f4c9b"
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "inputs": {
+    "vault-trees.json": "3b3a46220cbc12b66d6a594313870b24adefc9e54c6272d8c3f4c4f333fb8ccf",
+    "cook_vault_trees.py": "6ced2537b48e8c3d0eeb96c2de1a5ea0a1a859f9b52497a03932b1961d2309e8",
+    "outlines.json": "40e136ab4d6f2c10e81ff2dbf02041c8427a556248d0de9074d684198ffd22d2",
+    "rosette.ktx": "1d5a67f5fdbad92941fc85752e54b8359da7fe7095ef223cd726ccffb15ef308",
+    "moss.png": "ebae92457fe0c620a52e0a5b25d13b88dcfe8186c195b79f1a86e228158200fd",
+    "moss_normal.png": "cfaddda6b6aa7a3362944018f31af3171e56bf8339167c2ed40f23c0ada70125",
+    "willow.r8": "fe76e55a859af197fa25ce27f48279417e31aebc2bd5d14fdbd01877e252cac1",
+    "wood.r8": "f576914fb5e8910d77470e4a30648436677e47f136b16c60d2079a052df691ed",
+    "willow.ktx": "7793c4894ca1894e8d4086e0e59b105893b8d783dafb95a76f68c6c711d9586d",
+    "wood.ktx": "3e7f4ed691cf975a66d6872cc7c6eb7aa77e1c0c88c9f404c10a2c5070d40804"
+  },
+  "numpy_version": "2.5.5",
+  "trees": {
+    "2107": {
+      "bounds_m": [
+        -13.540509223937988,
+        -1.0571262836456299,
+        -19.324071884155273,
+        15.465511322021484,
+        27.866233825683594,
+        10.869912147521973
+      ],
+      "collision": {
+        "file": "vault-tree-2107-collision.obj",
+        "triangles": 2496,
+        "closed_parts": 33
+      },
+      "lods": {
+        "close": {
+          "triangles": 83410,
+          "vertices": 58482,
+          "bytes": 2605812
+        },
+        "flight": {
+          "triangles": 31598,
+          "vertices": 26160,
+          "bytes": 1131348
+        },
+        "distant": {
+          "triangles": 12295,
+          "vertices": 13837,
+          "bytes": 571902
+        }
+      },
+      "sha256": "3f903132ed7bdd6d90653490765a300626366423c2b81082f4f3a87250fddba5"
+    },
+    "4519": {
+      "bounds_m": [
+        -13.156576156616211,
+        -1.4211632013320923,
+        -12.436026573181152,
+        27.433305740356445,
+        33.24359893798828,
+        34.139671325683594
+      ],
+      "collision": {
+        "file": "vault-tree-4519-collision.obj",
+        "triangles": 2556,
+        "closed_parts": 34
+      },
+      "lods": {
+        "close": {
+          "triangles": 80586,
+          "vertices": 56627,
+          "bytes": 2522088
+        },
+        "flight": {
+          "triangles": 30459,
+          "vertices": 25324,
+          "bytes": 1094418
+        },
+        "distant": {
+          "triangles": 11984,
+          "vertices": 13565,
+          "bytes": 560244
+        }
+      },
+      "sha256": "a33d8ef2a25a09eafaadc983fa6ef8c7bbdee0754342d5675b9f27127afab3e2"
+    },
+    "8873": {
+      "bounds_m": [
+        -11.884249687194824,
+        -1.2116385698318481,
+        -18.502866744995117,
+        17.436445236206055,
+        31.871021270751953,
+        9.360604286193848
+      ],
+      "collision": {
+        "file": "vault-tree-8873-collision.obj",
+        "triangles": 3096,
+        "closed_parts": 43
+      },
+      "lods": {
+        "close": {
+          "triangles": 90942,
+          "vertices": 64182,
+          "bytes": 2856204
+        },
+        "flight": {
+          "triangles": 35098,
+          "vertices": 29098,
+          "bytes": 1258116
+        },
+        "distant": {
+          "triangles": 13984,
+          "vertices": 15507,
+          "bytes": 642156
+        }
+      },
+      "sha256": "909aa21ef5a3c500090d1212ae806e381d76d58788b36f2318484d1a2acf12d4"
+    }
+  }
+}

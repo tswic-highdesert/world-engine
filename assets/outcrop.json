@@ -1,0 +1,16 @@
+{
+  "seed": 731,
+  "plant": {
+    "height_m": 1.23,
+    "outer_radius_m": 0.87,
+    "blade_pairs": 7,
+    "wax": 0.72,
+    "tip_flex": 0.82
+  },
+  "rock": {
+    "length_m": 5.6,
+    "width_m": 3.6,
+    "height_m": 1.1,
+    "texture_tile_m": 3.0
+  }
+}

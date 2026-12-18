@@ -1,0 +1,13 @@
+{
+  "boulders": [
+    {"name": "split-crown", "source": "namaqualand_boulder_03", "node": "boulder_03_LOD0", "length_m": 3.06, "triangles": [18000, 3600, 540], "position_m": [-1.52, 0.22], "yaw_deg": -32},
+    {"name": "high-shoulder", "source": "namaqualand_boulder_04", "node": "boulder_04", "length_m": 2.52, "triangles": [18000, 3600, 540], "position_m": [1.48, 0.48], "yaw_deg": 18}
+  ],
+  "pebbles": [
+    {"name": "flake", "source": "namaqualand_stones_01", "node": "namaqualand_stones_01_a", "length_m": 0.018, "triangles": [740, 240, 128], "position_m": [-0.040, -0.023], "yaw_deg": 32},
+    {"name": "wedge", "source": "namaqualand_stones_01", "node": "namaqualand_stones_01_b", "length_m": 0.045, "triangles": [1200, 300, 128], "position_m": [-0.039, 0.009], "yaw_deg": -21},
+    {"name": "knuckle", "source": "namaqualand_stones_01", "node": "namaqualand_stones_01_c", "length_m": 0.032, "triangles": [920, 260, 120], "position_m": [-0.002, -0.009], "yaw_deg": -17},
+    {"name": "shard", "source": "namaqualand_stones_01", "node": "namaqualand_stones_01_d", "length_m": 0.038, "triangles": [960, 260, 120], "position_m": [0.027, 0.022], "yaw_deg": 35},
+    {"name": "grit", "source": "namaqualand_stones_01", "node": "namaqualand_stones_01_e", "length_m": 0.012, "triangles": [540, 220, 100], "position_m": [0.027, -0.012], "yaw_deg": 67}
+  ]
+}

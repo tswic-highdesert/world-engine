@@ -1,0 +1,50 @@
+const captures = [
+  ['highlands', 'Rift highlands', 'planet-mountains', 'A river winds between steep, snow-lined cliffs'],
+  ['desert', 'Glass Dune Sea', 'planet-desert', 'The dry continent seen from above'],
+  ['coast', 'Coastal breakers', 'ocean-coast-surf', 'Breaking waves roll over a rocky shore beneath an overcast sky'],
+  ['runner', 'Cliff Runner', 'planet-runner-dunes', 'The Cliff Runner glides just above a dune crest'],
+  ['monsoon', 'Monsoon lowlands', 'planet-jungle', 'Wetlands and winding channels beneath the clouds'],
+  ['orbit', 'Orbit', 'planet', 'The cloud-covered planet against the stars']
+]
+const byId = id => document.getElementById(id)
+let current = 0
+function show(offset) {
+  current = (current + offset + captures.length) % captures.length
+  const [image, name, shot, alt] = captures[current]
+  byId('full').href = byId('shot').src = 'images/' + image + '.jpg'
+  byId('shot').alt = alt
+  byId('name').textContent = name
+  byId('command').textContent = './world --shot ' + shot
+  byId('number').textContent = (current + 1) + ' / ' + captures.length
+}
+byId('next').onclick = () => show(1)
+byId('prev').onclick = () => show(-1)
+show(0)
+byId('copy').onclick = async () => {
+  try {
+    await navigator.clipboard.writeText(byId('shell').textContent)
+    byId('copy').textContent = 'Copied'
+  } catch {
+    const range = document.createRange()
+    range.selectNodeContents(byId('shell'))
+    const selection = window.getSelection()
+    selection.removeAllRanges()
+    selection.addRange(range)
+    byId('copy').textContent = 'Selected'
+  }
+  setTimeout(() => { byId('copy').textContent = 'Copy' }, 2000)
+}
+const stages = {
+  before: 'Intact dam between a dry pit and the river',
+  during: 'Water begins to surge through a gap in the dam',
+  after: 'Water fills the excavation after the dam breaks'
+}
+const buttons = document.querySelectorAll('[data-frame]')
+for (const button of buttons) {
+  button.onclick = () => {
+    const stage = button.dataset.frame
+    byId('dam').src = 'images/dam-' + stage + '.jpg'
+    byId('dam').alt = stages[stage]
+    for (const item of buttons) item.setAttribute('aria-pressed', String(item === button))
+  }
+}

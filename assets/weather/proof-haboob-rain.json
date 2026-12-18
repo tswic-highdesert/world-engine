@@ -1,0 +1,6 @@
+{
+  "segments": [
+    {"begin": -16800, "end": -2400, "strength": 0.9, "rain": 0, "humidity": 0.20},
+    {"begin": 600, "end": 7800, "strength": 0, "rain": 1.6, "humidity": 0.86}
+  ]
+}

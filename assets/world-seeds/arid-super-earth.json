@@ -1,0 +1,28 @@
+{
+  "schemaVersion":1,
+  "seedId":"arid-super-earth",
+  "masterSeed":"108472910421",
+  "tectonicSeed":"1024",
+  "surfaceGravity":16.5,
+  "rotationPeriodSec":24200,
+  "planetRadius":920000,
+  "axialTiltDeg":18.5,
+  "atmosphereDensity":1.42,
+  "atmosphereScaleHeight":4400,
+  "mieHaze":1.95,
+  "seaLevelOffset":-420,
+  "climateTempBiasC":14,
+  "climateMoistureScale":0.2,
+  "moonTideScale":0.7,
+  "windScale":1.45,
+  "islandArcStrength":0,
+  "stormIntensity":0.55,
+  "rayleighTint":[
+    2.85,
+    1.05,
+    0.28
+  ],
+  "moonSystem":"single",
+  "locked":true,
+  "contentHash":"a9d848b2e902c4ddffb88cc8456caba10dc673b48718faa82a3fe19fb9523f6b"
+}
