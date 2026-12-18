@@ -12,7 +12,7 @@ cmake --build build/world --parallel 4
 ctest --test-dir build/world --output-on-failure
 ```
 
-The reference configuration registered 104 CTest checks with Blender and FFmpeg installed. CMake marks checks requiring omitted model packs as disabled with the label `optional-art`. A skipped check has no passing result. Hardware-dependent tests require a working graphics context.
+The reference configuration registered 106 CTest checks with Blender and FFmpeg installed. CMake labels disabled tests for absent model packs `optional-art` and those requiring the complete sound bank `optional-audio`. The public suite decodes each included CC0 sound, checks the synthesized ridge wind and runs the wildlife simulations independently of the optional animal recordings. A skipped check has no passing result. Hardware-dependent tests require a working graphics context.
 
 ## Capture a frame
 

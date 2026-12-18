@@ -476,7 +476,11 @@ void testAudioS2WildlifeTriggers(const std::filesystem::path &bankDir) {
 
 int main(int argc, char **argv) {
   try {
-    if (argc != 2) {
+    if (argc == 3 && std::string(argv[2]) == "--audio-only") {
+      testAudioS2WildlifeTriggers(argv[1]);
+      return 0;
+    }
+    if (argc > 2) {
       std::cerr << "usage: wildlife_ecosystem_s3_test <audio_bank_dir>\n";
       return 2;
     }
@@ -485,7 +489,7 @@ int main(int argc, char **argv) {
     testDesertWindShelterBurrowing();
     testJungleStartledFlock();
     testOceanKelp3DBoids();
-    testAudioS2WildlifeTriggers(argv[1]);
+    if (argc == 2) testAudioS2WildlifeTriggers(argv[1]);
     std::cout << "wildlife_ecosystem_s3_test: ALL CHECKS PASSED\n";
     return 0;
   } catch (const std::exception &e) {

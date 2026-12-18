@@ -943,6 +943,14 @@ int main(int argc, char **argv) {
     const fs::path outDir =
         argc >= 3 ? fs::path(argv[2]) : fs::path("out/neon-audio-s2");
 
+    if (argc == 3 && std::string(argv[2]) == "--cc0") {
+      Mixer mixer(bankDir);
+      for (Cue cue : {Cue::Bark, Cue::Snow, Cue::Metal, Cue::Fracture, Cue::Beam,
+                      Cue::Rumble, Cue::Mud, Cue::Splash, Cue::Rain, Cue::Bubbles})
+        check(mixer.has(cue), "unable to decode CC0 cue " + std::to_string(int(cue)));
+      return 0;
+    }
+
     AuditReport report;
     auditBankAndSurfaces(bankDir, report);
     auditRoute1(bankDir, outDir, report);

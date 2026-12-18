@@ -74,7 +74,7 @@ The renderer builds terrain tiles on your GPU as you move. No map server, paid s
 
 ### What changed from the video?
 
-The public build uses the original Cliff Runner sculpt, procedural vegetation, licensed scans and ten CC0 sound effects. Tripo was used for some models in the development build. Those model packs and optional generated sounds are excluded. Some scenes have fewer props and animals, and the viewer may print messages about missing optional packages. Character and vehicle demos that require those packages are outside this release.
+The public build uses the original Cliff Runner sculpt, procedural vegetation, licensed scans, a synthesized wind loop and ten CC0 sound effects. Tripo was used for some models in the development build. Those model packs and optional generated sounds are excluded. Some scenes have fewer props and animals, and the viewer may print messages about missing optional packages. Character and vehicle demos that require those packages are outside this release.
 
 You can import your own assets with Blender on your PATH.
 
