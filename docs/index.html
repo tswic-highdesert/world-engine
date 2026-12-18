@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>World Engine · A procedural planet in C++</title>
-<meta name="description" content="Fly from orbit to a riverbank, carve the ground and watch water find a new path. Explore the open-source C++ planet engine and the tests behind it.">
-<meta property="og:title" content="World Engine">
-<meta property="og:description" content="From orbit to a riverbank. A procedural planet in C++ and OpenGL.">
+<title>World Engine · I asked AI agents to build a planet</title>
+<meta name="description" content="Fly a Cliff Runner over the dunes, hunt for a predator in the kelp and blow a hole in a dam. Get the open-source C++ engine, models and tests.">
+<meta property="og:title" content="World Engine · I asked AI agents to build a planet">
+<meta property="og:description" content="You asked for the source code. Here’s the planet, the creatures and the test that decides whether a flood counts.">
 <meta property="og:image" content="https://tswic-highdesert.github.io/world-engine/images/cover.jpg">
 <meta name="theme-color" content="#06090c">
 <link rel="icon" href="mark.svg">
 <link rel="preload" as="font" href="fonts/SpaceGrotesk.ttf" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="site.css">
-<script defer src="site.js"></script>
+<link rel="stylesheet" href="site.css?v=2">
+<script defer src="site.js?v=2"></script>
 </head>
 <body>
 <header class="wrap">
@@ -23,51 +23,59 @@
 <section class="hero wrap" aria-labelledby="title">
 <div class="planet"><img src="images/orbit.jpg" alt="A blue, cloud-covered planet above a dark star field" fetchpriority="high" width="1920" height="1080"></div>
 <div class="intro">
-<div class="label"><i></i> Open source · GPLv3</div>
+<div class="label"><i></i> Open source · C++17 · GPLv3</div>
 <h1 id="title">World<br>Engine</h1>
-<p>Fly from orbit to a riverbank. Cut through a dam and watch the water find a new path.</p>
-<div class="actions"><a class="button" href="#run">Run locally <span>↓</span></a><a href="https://github.com/tswic-highdesert/world-engine/tree/main/runtime">Explore the code ↗</a></div>
+<p>I asked AI agents to build a planet. You asked for the code. I threw in the creatures, too.</p>
+<div class="actions"><a class="button" href="#run">Get the engine <span>↓</span></a><a href="#process">How we built it ↓</a></div>
 </div>
-<dl><div><dt>Planet radius</dt><dd>600 km</dd></div><div><dt>Solar day</dt><dd>5.5 hours</dd></div><div><dt>Flight physics</dt><dd>120 Hz</dd></div><div><dt>Renderer</dt><dd>OpenGL 4.6</dd></div></dl>
+<dl><div><dt>Around the equator</dt><dd>3,770 km</dd></div><div><dt>One full day</dt><dd>5.5 hours</dd></div><div><dt>Flight physics</dt><dd>120 Hz</dd></div><div><dt>Renderer</dt><dd>OpenGL 4.6</dd></div></dl>
 </section>
 <section class="wrap section" id="field">
-<div class="label">01 / In-engine captures</div>
-<h2>One planet, many scales.</h2>
+<div class="label">01 / Ten views from the engine</div>
+<h2>Where would you land?</h2>
 <figure>
-<a id="full" href="images/highlands.jpg" aria-label="Open full-resolution capture"><img width="1920" height="1080" id="shot" src="images/highlands.jpg" alt="A river winds between steep, snow-lined cliffs in the Rift highlands"></a>
+<a id="full" href="images/highlands.jpg" aria-label="Open full-resolution capture"><img width="1920" height="1080" id="shot" src="images/highlands.jpg" alt="A ribbon of water winds between snow-lined cliffs beneath a low ceiling of cloud in the Rift highlands"></a>
 <figcaption>
-<div aria-live="polite"><strong id="name">Rift highlands</strong><code id="command">./world --shot planet-mountains</code></div>
+<div aria-live="polite"><strong id="name">Rift highlands</strong><p id="note">The water looks like a runway. Follow it around the bend and see how long you can keep your wings dry.</p><code id="command">./world --shot planet-mountains</code></div>
 <div class="control"><button type="button" aria-label="Previous capture" id="prev">←</button><span id="number"></span><button type="button" aria-label="Next capture" id="next">→</button></div>
 </figcaption>
 </figure>
 </section>
 <section class="wrap section split" id="run">
-<div><div class="label">02 / Quick start</div><h2>Take the controls.</h2>
-<p>Build the native C++17 viewer on Linux with OpenGL 4.6. The download is about 250 MB. Your GPU generates terrain as you fly, even offline. No account or API key required.</p>
-<a class="more" href="https://github.com/tswic-highdesert/world-engine#quick-start">Dependencies and controls ↗</a></div>
-<div class="terminal"><div><span>Linux / shell</span><button id="copy" type="button">Copy</button></div><pre><code id="shell">git clone --depth 1 https://github.com/tswic-highdesert/world-engine.git
+<div><div class="label">02 / First flight</div><h2>A whole planet in 250 MB?</h2>
+<p>The download gives your GPU the rules for building the landscape. It works out the shape of each ridge as you fly closer. Switch off Wi-Fi halfway down from orbit and the mountains still show up.</p>
+<a class="more" href="https://github.com/tswic-highdesert/world-engine#quick-start">Setup and controls ↗</a></div>
+<div class="terminal"><div><span>Linux · OpenGL 4.6</span><button id="copy" type="button">Copy</button></div><pre><code id="shell">git clone --depth 1 https://github.com/tswic-highdesert/world-engine.git
 cd world-engine
-./world</code></pre><p>Scroll to descend. Press <kbd>1</kbd> for Brackwater Reach or <kbd>F1</kbd> to return to orbit.</p></div>
+./world</code></pre><p>Press <kbd>1</kbd> to drop into Brackwater Reach. Hit <kbd>C</kbd> to take control of the Cliff Runner, then <kbd>Space</kbd> to spread your wings.</p></div>
 </section>
 <section class="wrap section split" id="models">
-<figure><a href="images/kelp.jpg"><img src="images/kelp.jpg" width="1920" height="1080" alt="Sunlight streams through the kelp canopy above the reef"></a></figure>
-<div><div class="label">03 / Model library</div><h2>Below the surface.</h2>
-<p>The Cliff Runner comes with the engine. Pick a reef, a forest or a vehicle to download next. All 13 packs together take 3.21 GB to download and include editable models.</p>
-<a class="more" href="https://github.com/tswic-highdesert/world-engine/blob/main/MODELS.md">Choose model packs ↗</a></div>
+<figure><a href="images/kelp.jpg"><img src="images/kelp.jpg" width="1920" height="1080" alt="A ray passes overhead. A green fish with leaf-shaped fins hides beside the sponges at the lower left."></a></figure>
+<div><div class="label">03 / Model library</div><h2>One of those leaves has teeth.</h2>
+<p>Look just to the right of the sponges. That patch of green is a 1.45&nbsp;m ambush predator. If you’re feeling cruel, open the model in Blender and paint it hot pink.</p>
+<p>The Cliff Runner comes with the engine. The other models are in 13 optional packs, 3.21 GB in all.</p>
+<a class="more" href="https://github.com/tswic-highdesert/world-engine/blob/main/MODELS.md">Browse the model library ↗</a></div>
 </section>
 <section class="wrap section split" id="process">
-<div><div class="label">04 / Development notes</div><h2>Did the dam break?</h2>
-<p>A hole in a wall can look convincing while the river stays put. See how the agents tested the breach, then run the same experiment and measure the wave downstream.</p>
-<a class="more" href="https://github.com/tswic-highdesert/world-engine/blob/main/WORKFLOW.md">How the agents worked ↗</a></div>
+<div><div class="label">04 / How we tested the agents’ work</div><h2>The dam blew up. Did the river notice?</h2>
+<p>Watch the empty basin on the left. After the blast, the water has to rush through the gap at more than 0.5&nbsp;m/s and rise by more than 65&nbsp;cm downstream. A spectacular explosion and a 64&nbsp;cm rise? The test fails.</p>
+<a class="more" href="https://github.com/tswic-highdesert/world-engine/blob/main/WORKFLOW.md">Recreate the experiment ↗</a></div>
 <figure class="study">
-<img id="dam" src="images/dam-after.jpg" width="1200" height="675" alt="Water fills the excavation after the dam breaks">
+<img id="dam" src="images/dam-before.jpg" width="1200" height="675" alt="An intact dam separates the river on the right from the empty basin on the left">
 <figcaption aria-label="Dam sequence">
-<button data-frame="before" aria-pressed="false">Before</button>
-<button data-frame="during" aria-pressed="false">Breach</button>
-<button data-frame="after" aria-pressed="true">After</button>
-<a href="https://github.com/tswic-highdesert/world-engine/blob/main/tests/planet_voxels.cpp">Test ↗</a>
+<button data-frame="before" aria-pressed="true">Before</button>
+<button data-frame="during" aria-pressed="false">Blast</button>
+<button data-frame="after" aria-pressed="false">After</button>
+<a href="https://github.com/tswic-highdesert/world-engine/blob/main/tests/planet_voxels.cpp#L428-L455">Code ↗</a>
 </figcaption>
 </figure>
+</section>
+<section class="wrap section closing">
+<div class="label">05 / A note from Tal</div>
+<h2>How do you write a test for fun?</h2>
+<p>I can give an agent a dam, a river and a number to beat. I still haven’t figured out how to tell it to make me want to play for ten more minutes.</p>
+<p>You’ve got a flying animal, a river you can reroute and a planet you can dig into. What happens in the first ten minutes of your game?</p>
+<a class="more" href="https://github.com/tswic-highdesert/world-engine/issues/new?title=Game%20idea%3A%20">Pitch a game idea on GitHub ↗</a>
 </section>
 </main>
 <footer class="wrap"><span>World Engine · Tal Swicegood</span><a href="https://github.com/tswic-highdesert/world-engine/blob/main/LICENSE">GPLv3</a><a href="https://github.com/tswic-highdesert/world-engine/blob/main/THIRD_PARTY.md">Credits</a><a href="#top">Back to top ↑</a></footer>

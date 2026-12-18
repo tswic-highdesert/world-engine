@@ -81,3 +81,19 @@ footer{flex-wrap:wrap;gap:20px}
 footer span{flex-basis:100%}
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+h2{text-wrap:balance}
+.intro p,.split p,.closing p,#note{text-wrap:pretty}
+#field figcaption{align-items:flex-start;gap:20px}
+#field figcaption>div:first-child{min-width:0}
+#note{font-size:17px;max-width:60ch;margin:6px 0 10px}
+.control{flex-shrink:0}
+.split p+p,.closing p+p{margin-top:1em}
+.closing{border-top:1px solid var(--line)}
+.closing p{max-width:60ch}
+@media(max-width:420px){
+  .actions{gap:14px;font-size:13px}
+  .button{padding:12px;gap:7px}
+  .terminal>div{font-size:10px;letter-spacing:.07em}
+  #note{font-size:16px}
+}

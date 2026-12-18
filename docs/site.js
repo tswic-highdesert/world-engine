@@ -1,5 +1,5 @@
 const captures = [
-  ['highlands', 'Rift highlands', 'planet-mountains', 'A river winds between steep, snow-lined cliffs'],
+  ['highlands', 'Rift highlands', 'planet-mountains', 'A ribbon of water winds between snow-lined cliffs beneath a low ceiling of cloud'],
   ['runner-ground', 'Cliff Runner', 'planet-runner-ground', 'The Cliff Runner stands with wings folded on a snowy ledge'],
   ['reef', 'Sunlit reef', 'ocean-reef', 'Fish swim through a stone arch surrounded by coral', 'underwater'],
   ['desert', 'Glass Dune Sea', 'planet-desert', 'The dry continent seen from above'],
@@ -10,6 +10,18 @@ const captures = [
   ['monsoon', 'Monsoon lowlands', 'planet-jungle', 'Wetlands and winding channels beneath the clouds'],
   ['orbit', 'Orbit', 'planet', 'The cloud-covered planet against the stars']
 ]
+const notes = {
+  highlands: 'The water looks like a runway. Follow it around the bend and see how long you can keep your wings dry.',
+  'runner-ground': 'Folded up, those wings clear the ribs by about two millimeters. Yes, there’s a test for that.',
+  reef: 'Try threading the stone arch. The fish have a head start.',
+  desert: 'Pick a ridge on the horizon. Fly toward it and watch the little ripples in the sand turn into hills.',
+  jungle: 'Look along the fallen trunk. The tail gives away the lizard before the rest of it comes into focus.',
+  coast: 'Try to land on the last dry rock. Wait for the next breaker before you declare victory.',
+  runner: 'Let go of Space and ride the warm air. How many dunes can you clear without another flap?',
+  woodland: 'Get down to mushroom height. A fallen branch is a bridge and a patch of moss is a forest.',
+  monsoon: 'Those two gaps in the rock are Tide Gate. Pick one and fly through it.',
+  orbit: 'Press F1 to come back here. Somewhere under those clouds is the log with the lizard on it.'
+}
 const byId = id => document.getElementById(id)
 let current = 0
 function show(offset) {
@@ -18,6 +30,7 @@ function show(offset) {
   byId('full').href = byId('shot').src = 'images/' + image + '.jpg'
   byId('shot').alt = alt
   byId('name').textContent = name
+  byId('note').textContent = notes[image]
   const prepare = pack ? 'python3 scripts/models.py ' + pack + ' && ' : ''
   byId('command').textContent = prepare + './world --shot ' + shot
   byId('number').textContent = (current + 1) + ' / ' + captures.length
