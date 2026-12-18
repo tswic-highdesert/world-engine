@@ -1,0 +1,68 @@
+{
+  "description": "Curated Brackwater riverbank landmark grove of Tripo-sculpted hero trees (hybrid procedural canopy + lush Crown Sea umbrella + ancient hollow snag) with world-space triplanar detail and live wind sway.",
+  "props": [
+    {
+      "asset": "trees/tripo/vault-trunk-hybrid.pbrbin",
+      "brackwater_xz": [-1128, -2492],
+      "yaw_deg": 112,
+      "scale": 1.04,
+      "y_offset": -0.25,
+      "align_slope": false,
+      "dress_ground": false
+    },
+    {
+      "asset": "trees/tripo/vault-tree-lush-v2.pbrbin",
+      "brackwater_xz": [-1118, -2448],
+      "yaw_deg": 62,
+      "scale": 0.96,
+      "y_offset": -0.25,
+      "align_slope": false,
+      "dress_ground": false
+    },
+    {
+      "asset": "trees/tripo/vault-trunk-hero.pbrbin",
+      "brackwater_xz": [-1068, -2435],
+      "yaw_deg": 78,
+      "scale": 0.95,
+      "y_offset": -0.25,
+      "align_slope": false,
+      "dress_ground": false
+    },
+    {
+      "asset": "trees/tripo/vault-tree-lush-v2.pbrbin",
+      "brackwater_xz": [-1052, -2385],
+      "yaw_deg": 118,
+      "scale": 1.12,
+      "y_offset": -0.25,
+      "align_slope": false,
+      "dress_ground": false
+    },
+    {
+      "asset": "trees/tripo/vault-trunk-hybrid.pbrbin",
+      "brackwater_xz": [-1082, -2348],
+      "yaw_deg": 148,
+      "scale": 0.92,
+      "y_offset": -0.25,
+      "align_slope": false,
+      "dress_ground": false
+    },
+    {
+      "asset": "trees/tripo/vault-tree-lush-v2.pbrbin",
+      "brackwater_xz": [-1062, -2308],
+      "yaw_deg": 40,
+      "scale": 1.02,
+      "y_offset": -0.25,
+      "align_slope": false,
+      "dress_ground": false
+    },
+    {
+      "asset": "trees/tripo/vault-trunk-hybrid.pbrbin",
+      "brackwater_xz": [-1100, -2400],
+      "yaw_deg": 90,
+      "scale": 1.08,
+      "y_offset": -0.25,
+      "align_slope": false,
+      "dress_ground": false
+    }
+  ]
+}

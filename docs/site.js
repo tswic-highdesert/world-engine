@@ -1,8 +1,12 @@
 const captures = [
   ['highlands', 'Rift highlands', 'planet-mountains', 'A river winds between steep, snow-lined cliffs'],
+  ['runner-ground', 'Cliff Runner', 'planet-runner-ground', 'The Cliff Runner stands with wings folded on a snowy ledge'],
+  ['reef', 'Sunlit reef', 'ocean-reef', 'Fish swim through a stone arch surrounded by coral', 'underwater'],
   ['desert', 'Glass Dune Sea', 'planet-desert', 'The dry continent seen from above'],
+  ['jungle', 'Jungle floor', 'jungle-fauna-hero', 'A small reptile rests on a moss-covered log', 'jungle'],
   ['coast', 'Coastal breakers', 'ocean-coast-surf', 'Breaking waves roll over a rocky shore beneath an overcast sky'],
-  ['runner', 'Cliff Runner prototype', 'planet-runner-dunes', 'The earlier Cliff Runner sculpt glides just above a dune crest'],
+  ['runner', 'Dune flight', 'planet-runner-dunes', 'The Cliff Runner glides just above a dune crest'],
+  ['woodland', 'Woodland fungi', 'woodland-floor', 'Mushrooms sprout beside leaf litter on a mossy rock', 'woodland'],
   ['monsoon', 'Monsoon lowlands', 'planet-jungle', 'Wetlands and winding channels beneath the clouds'],
   ['orbit', 'Orbit', 'planet', 'The cloud-covered planet against the stars']
 ]
@@ -10,11 +14,12 @@ const byId = id => document.getElementById(id)
 let current = 0
 function show(offset) {
   current = (current + offset + captures.length) % captures.length
-  const [image, name, shot, alt] = captures[current]
+  const [image, name, shot, alt, pack] = captures[current]
   byId('full').href = byId('shot').src = 'images/' + image + '.jpg'
   byId('shot').alt = alt
   byId('name').textContent = name
-  byId('command').textContent = './world --shot ' + shot
+  const prepare = pack ? 'python3 scripts/models.py ' + pack + ' && ' : ''
+  byId('command').textContent = prepare + './world --shot ' + shot
   byId('number').textContent = (current + 1) + ' / ' + captures.length
 }
 byId('next').onclick = () => show(1)

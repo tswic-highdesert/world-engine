@@ -98,7 +98,10 @@ int verifyStrictProgram(const char *label, const char *vsSrc, const char *fsSrc,
   return samplers;
 }
 
-void verifyGroom(const RunnerMesh &rmesh) {
+void verifyMeshAndHairLocks(const RunnerMesh &rmesh) {
+  check(rmesh.hasSculptedWings, "Sculpted 3D wings (runner-wings.bin) must load");
+  check(rmesh.bodyIndexCount > 0 && rmesh.wingIndexCount > 0,
+        "RunnerMesh must contain both body and sculpted wing triangles");
   check(!rmesh.hairLocks.empty(), "RunnerMesh must populate groomed hairLocks");
 
   std::array<int, 6> zoneCounts{};
@@ -118,22 +121,6 @@ void verifyGroom(const RunnerMesh &rmesh) {
   check(maxLockLen <= 0.045f,
         "Hair locks must stay sleek and proportional without hiding joints (max=" +
             std::to_string(maxLockLen) + ")");
-}
-
-void verifyMeshAndHairLocks(const RunnerMesh &rmesh) {
-  check(rmesh.hasSculptedWings, "Sculpted 3D wings (runner-wings.bin) must load");
-  check(rmesh.bodyIndexCount > 0 && rmesh.wingIndexCount > 0,
-        "RunnerMesh must contain both body and sculpted wing triangles");
-  // The original CRF1 sculpt has no groom channels. Only CRF2/3 store them.
-  std::ifstream body(FLIGHT_BODY_PATH, std::ios::binary);
-  char magic[4];
-  check(bool(body.read(magic, 4)), "Runner mesh header missing");
-  const bool shelter = std::string(magic, 4) == "CRF1";
-  if (shelter) {
-    check(rmesh.hairLocks.empty(), "CRF1 unexpectedly generated hair locks");
-  } else {
-    verifyGroom(rmesh);
-  }
 
   // Verify rest paw soles align with pawSole = -0.1605 m within 2 mm.
   std::array<float, 4> pawMinY{1e9f, 1e9f, 1e9f, 1e9f};
@@ -147,8 +134,9 @@ void verifyMeshAndHairLocks(const RunnerMesh &rmesh) {
     check(std::fabs(pawMinY[i] - (-0.1605f)) < 0.0025f,
           "Rest paw sole height mismatch for limb " + std::to_string(i));
 
-  std::cout << "  [1/5] Mesh OK: verts=" << rmesh.verts.size()
-            << ", hairLocks=" << rmesh.hairLocks.size() << "\n";
+  std::cout << "  [1/5] Mesh & hair-locks OK: verts=" << rmesh.verts.size()
+            << ", mantleLocks=" << zoneCounts[HairLock::Mantle]
+            << ", maxLockLen=" << maxLockLen << " m\n";
 }
 
 void verifyShoulderWingContinuityAndClearance(const RunnerMesh &rmesh) {
@@ -533,7 +521,7 @@ int main() {
     verifyShoulderWingContinuityAndClearance(rmesh);
     verifyPawLoadAndBarkGripContact();
     verifyLiveOpenGLAndGpuTransformFeedback(rmesh);
-    std::cout << "PASS: cliff_runner_target_lock (pose, wing, paw, "
+    std::cout << "PASS: cliff_runner_target_lock (all pose, wing, paw, fur, "
                  "strict-GL & sampler constraints verified)\n";
     return 0;
   } catch (const std::exception &e) {

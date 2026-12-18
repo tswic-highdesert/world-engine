@@ -14,4 +14,8 @@ The [project license](LICENSE) covers the original engine, shaders, tools, tests
 | Animation | [Universal Animation Library](third_party/quaternius_ual/README.md) by Quaternius, converted by J-Ponzo, CC0. Includes actions retargeted to the sample mannequin. |
 | Sound | [Kenney and rubberduck](assets/audio/LICENSES.md), CC0 |
 
-The Cliff Runner uses the earlier shelter sculpt fitted to the current rig and procedural wings. Tripo exports, optional generated sound effects, third-party motion capture packs and the studio's reference library are excluded. The asset cooker accepts your own files. You are responsible for the rights to any files you import.
+## Model library
+
+Tal Swicegood releases the original models and textures in this repository and its [model packs](MODELS.md) under GPL-3.0-only. This includes the current Cliff Runner body and textures, the procedural wing rig and models made with Tripo Studio. Tripo was used during authoring. The engine has no runtime dependency on the service.
+
+The micro-world pack includes Poly Haven CC0 stone and bark scans. Its manifest identifies the source for each specimen. Existing third-party credits above apply to materials and animations embedded in the models. Optional generated sound effects, external motion capture databases and the studio reference library are excluded.

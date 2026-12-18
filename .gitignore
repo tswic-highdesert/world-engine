@@ -16,3 +16,11 @@ frame_[0-9][0-9][0-9][0-9][0-9]*.png
 
 # Feedback zips received by scripts/playtest_upload_server.py
 /playtest-uploads/
+
+# Downloaded model library and local placement manifest
+/assets/*/cooked/
+/assets/*/tripo/
+/assets/vehicles/
+/assets/**/*.blend
+/assets/creatures/cliff-runner/*.glb
+/assets/world-props.json

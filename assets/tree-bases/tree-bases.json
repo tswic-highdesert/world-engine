@@ -1,0 +1,144 @@
+{
+  "recipe_sha256": "db18142ce91e61ae81151a97db1f25c548865bb58d734b430127991dfec4e070",
+  "materials": {
+    "bark": "willow.ktx",
+    "wood": "wood.ktx",
+    "moss": "moss.png",
+    "moss_normal": "moss_normal.png"
+  },
+  "inputs": {
+    "willow.ktx": "7793c4894ca1894e8d4086e0e59b105893b8d783dafb95a76f68c6c711d9586d",
+    "wood.ktx": "3e7f4ed691cf975a66d6872cc7c6eb7aa77e1c0c88c9f404c10a2c5070d40804",
+    "willow.r8": "fe76e55a859af197fa25ce27f48279417e31aebc2bd5d14fdbd01877e252cac1",
+    "wood.r8": "f576914fb5e8910d77470e4a30648436677e47f136b16c60d2079a052df691ed",
+    "moss.png": "ebae92457fe0c620a52e0a5b25d13b88dcfe8186c195b79f1a86e228158200fd",
+    "moss_normal.png": "cfaddda6b6aa7a3362944018f31af3171e56bf8339167c2ed40f23c0ada70125"
+  },
+  "sites": {
+    "creek-buttress": {
+      "name": "creek-buttress",
+      "host": -1,
+      "sector": 1,
+      "form": "buttress",
+      "bounds_m": [
+        -9.848200798034668,
+        -5.062236785888672,
+        2.141347646713257,
+        -1.874464750289917,
+        9.111597061157227,
+        7.1663818359375
+      ],
+      "lods": {
+        "close": {
+          "triangles": 54948,
+          "vertices": 28812,
+          "gpu_bytes": 1366920
+        },
+        "flight": {
+          "triangles": 10204,
+          "vertices": 5739,
+          "gpu_bytes": 267828
+        },
+        "distant": {
+          "triangles": 1978,
+          "vertices": 1302,
+          "gpu_bytes": 58740
+        }
+      }
+    },
+    "bridge-fork": {
+      "name": "bridge-fork",
+      "host": 0,
+      "sector": 0,
+      "form": "flood-fork",
+      "bounds_m": [
+        -9.09681510925293,
+        -3.419393301010132,
+        -9.07641887664795,
+        -3.596968173980713,
+        9.213287353515625,
+        -4.676156997680664
+      ],
+      "lods": {
+        "close": {
+          "triangles": 56160,
+          "vertices": 29012,
+          "gpu_bytes": 1381392
+        },
+        "flight": {
+          "triangles": 10008,
+          "vertices": 5413,
+          "gpu_bytes": 254916
+        },
+        "distant": {
+          "triangles": 1794,
+          "vertices": 1081,
+          "gpu_bytes": 49680
+        }
+      }
+    },
+    "upper-buttress": {
+      "name": "upper-buttress",
+      "host": 1,
+      "sector": 1,
+      "form": "buttress",
+      "bounds_m": [
+        -8.159521102905273,
+        -1.6941906213760376,
+        -26.808048248291016,
+        -3.302593946456909,
+        11.781368255615234,
+        -22.307096481323242
+      ],
+      "lods": {
+        "close": {
+          "triangles": 54948,
+          "vertices": 28812,
+          "gpu_bytes": 1366920
+        },
+        "flight": {
+          "triangles": 10204,
+          "vertices": 5739,
+          "gpu_bytes": 267828
+        },
+        "distant": {
+          "triangles": 1978,
+          "vertices": 1302,
+          "gpu_bytes": 58740
+        }
+      }
+    },
+    "opposite-fork": {
+      "name": "opposite-fork",
+      "host": 6,
+      "sector": 21,
+      "form": "flood-fork",
+      "bounds_m": [
+        7.427852153778076,
+        -0.8293874859809875,
+        -14.516639709472656,
+        11.625911712646484,
+        8.172750473022461,
+        -10.982059478759766
+      ],
+      "lods": {
+        "close": {
+          "triangles": 56160,
+          "vertices": 29012,
+          "gpu_bytes": 1381392
+        },
+        "flight": {
+          "triangles": 10008,
+          "vertices": 5413,
+          "gpu_bytes": 254916
+        },
+        "distant": {
+          "triangles": 1794,
+          "vertices": 1081,
+          "gpu_bytes": 49680
+        }
+      }
+    }
+  },
+  "bundle_sha256": "1464daa7104e80d84b28f2eeee951944562e52147d43693a803830b212286163"
+}

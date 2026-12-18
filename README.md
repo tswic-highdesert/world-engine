@@ -3,6 +3,7 @@
 <p align="center">
   <a href="https://tswic-highdesert.github.io/world-engine/"><b>Gallery</b></a> &nbsp; · &nbsp;
   <a href="#quick-start"><b>Quick start</b></a> &nbsp; · &nbsp;
+  <a href="MODELS.md"><b>Model library</b></a> &nbsp; · &nbsp;
   <a href="WORKFLOW.md"><b>How the agents worked</b></a> &nbsp; · &nbsp;
   <a href="VALIDATION.md"><b>Test results</b></a>
 </p>
@@ -13,15 +14,15 @@ Fly down from orbit, follow a river through the mountains, then cut through its 
 
 [![The monsoon lowlands and the twin openings of Tide Gate](docs/images/monsoon.jpg)](docs/images/monsoon.jpg)
 
-| [![Breaking surf](docs/images/coast.jpg)](docs/images/coast.jpg) | [![Early Cliff Runner sculpt above the dunes](docs/images/runner.jpg)](docs/images/runner.jpg) |
+| [![Breaking surf](docs/images/coast.jpg)](docs/images/coast.jpg) | [![Cliff Runner above the dunes](docs/images/runner.jpg)](docs/images/runner.jpg) |
 | --- | --- |
-| Coastal breakers · `ocean-coast-surf` | Cliff Runner prototype · `planet-runner-dunes` |
+| Coastal breakers · `ocean-coast-surf` | Cliff Runner · `planet-runner-dunes` |
 
 All screenshots on this page came from the public build. Open any frame at full size or use its camera name with `./world --shot`.
 
 ## Quick start
 
-Use a Linux desktop with OpenGL 4.6 drivers, a C++17 compiler, CMake 3.18+, Python 3, SDL3, GLEW, libpng and json-c development files. The first launch compiles the viewer, builds tree data and compiles shaders. Give it a few minutes.
+Use a Linux desktop with OpenGL 4.6 drivers, a C++17 compiler, CMake 3.18+, Python 3, SDL3, GLEW, libpng and json-c development files. The current Cliff Runner is included. The first launch compiles the viewer, builds tree data and compiles shaders. Give it a few minutes.
 
 On Arch Linux, install the dependencies with
 
@@ -68,24 +69,29 @@ Try flying the same route on a different planet or open a specific camera.
 
 ## How big is the world?
 
-The default planet has a **600 km radius** and a **3,770 km equator**. These sizes were measured on the first public release and rounded to decimal units.
+The default planet has a **600 km radius** and a **3,770 km equator**. The renderer generates terrain tiles locally on your GPU as you move. A 5½-hour day moves the sunlight across the planet. Flight physics runs at 120 Hz.
 
-| What you get | Size |
+| What you get | Approximate size |
 | --- | ---: |
-| Shallow clone transfer | 214 MB |
-| Files after checkout, excluding Git metadata | 264 MB |
-| Full checkout including Git metadata | 478 MB |
-| Development files including authoring material, outside this release | 3.92 GB |
+| Shallow clone download | 250 MB |
+| Files after checkout, excluding Git metadata | 303 MB |
+| All 13 optional model packs | 3.21 GB download · 3.34 GB unpacked |
+| Development project including authoring material | 3.92 GB |
 
-Leave additional space for build products and shader caches. These numbers describe the engine project. A finished game would have its own install size.
+Allow extra space for compilation and shader caches. These are project sizes. The viewer runs offline without a map server, API key, Git LFS or paid subscription.
 
-The renderer builds terrain tiles on your GPU as you move. No map server, paid service, API key or Git LFS download is required. A 5½-hour day moves the sunlight across the planet. The flight simulation ticks 120 times a second, independent of the display rate.
+## Get the models from the video
 
-### What changed from the video?
+The base viewer includes the current Cliff Runner with its groomed fur, leaf-shaped tail and folding wings. The [model library](MODELS.md) adds all the other models, including the Survey Bike, modular characters, animals, plants, rocks and editable Blender scenes. To start with the kelp forest, run
 
-**The public Cliff Runner uses an earlier sculpt.** It has been fitted to the current wing rig. The newer version in development has a leaf-shaped tail and groomed fur. Its Tripo model and texture maps are excluded from this release.
+```sh
+python3 scripts/models.py underwater kelp-canyon
+./world --shot ocean-kelp
+```
 
-The public build includes procedural vegetation, licensed scans, a synthesized wind loop and ten CC0 sound effects. Other Tripo model packs and optional generated sounds are excluded. Some scenes have fewer props and animals, and the viewer may print messages about missing optional packages. Character and vehicle demos that require those packages are outside this release.
+[![Light filtering through a kelp forest](docs/images/kelp.jpg)](MODELS.md)
+
+Use `python3 scripts/models.py all` for everything or `--list` to choose individual packs. The installer checks SHA-256 hashes. Without a pack, some scenes have fewer props and the console may report missing models. Optional generated sounds, external motion capture data and the studio reference library are excluded.
 
 You can import your own assets with Blender on your PATH.
 

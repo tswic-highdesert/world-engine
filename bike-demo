@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+bike=assets/vehicles/survey-bike/survey-bike-tilter-rigged.glb
+if [ -f "$bike" ] && [ ! -f out/cooked/survey-bike-tilter-rigged.pbrbin ]; then
+  ./cook-asset "$bike" --target-length 1.95 --lods 0,32000,16000 -o out/cooked/survey-bike-tilter-rigged.pbrbin
+fi
+exec ./world --shot bike "$@"
